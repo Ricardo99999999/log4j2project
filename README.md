@@ -1,6 +1,5 @@
-### Siguiente pasos
+### Documentation
 
-1. Entender bien el xml : DONE
-2. Hacer alguna prueba más para ver si hay que tener algo más en cuenta en el valor de la variable
-3. Entender como funciona la declaración : ok
-4. 
+1. Documentation : https://logging.apache.org/log4j/2.x/javadoc/log4j-api/org/apache/logging/log4j/Level.html
+2. Maven central log4j2 API : https://mvnrepository.com/artifact/org.apache.logging.log4j/log4j-api/2.23.1
+3. Maven central log4j2 core : https://mvnrepository.com/artifact/org.apache.logging.log4j/log4j-core/2.23.1
