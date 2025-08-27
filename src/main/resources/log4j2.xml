@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="WARN">
+<!--    Los appenders permiten decidir donde queremos hacer la impresión. El pattern indica el formato de salida-->
+    <Appenders>
+        <!-- ConsoleAppender: imprime en consola -->
+        <Console name="Console" target="SYSTEM_OUT">
+            <PatternLayout pattern="[%d{HH:mm:ss}] [%-5level] %c{1} - %msg%n" />
+        </Console>
+    </Appenders>
+
+<!--    Definición de loggers-->
+    <Loggers>
+        <!-- Logger específico de tu paquete -->
+        <!--<Logger name="logGroup" level="ALL" additivity="false">
+            <AppenderRef ref="Console"/>
+&lt;!&ndash;            OFF , FATAL , ERROR , WARN, INFO , DEBUG , TRACE, ALL&ndash;&gt;
+        </Logger>-->
+
+        <!-- Logger raíz - Si no se definen loggers para un paquete, se recogerá este-->
+        <Root level="info">
+            <AppenderRef ref="Console"/>
+        </Root>
+    </Loggers>
+</Configuration>
